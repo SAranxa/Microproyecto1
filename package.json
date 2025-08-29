@@ -1,0 +1,22 @@
+{
+  "name": "microproyecto",
+  "version": "1.0.0",
+  "description": "A microproject for cloud computing",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js",
+    "load-test": "artillery run"
+  },
+  "keywords": [
+    "cloud",
+    "microproject",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "artillery": "^2.0.0"
+  }
+}
